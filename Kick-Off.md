@@ -20,4 +20,7 @@ GO
 
 5. IDENTIFIKOVAT ZPŮSOBY NOTIFIKACÍ
 
-6. PROJEKTOVÝ PLÁN
+Výsledek | očekávaný do konce ledna:
+1. Strukturované funkční požadavky
+2. High-level analýza
+3. PROJEKTOVÝ PLÁN
