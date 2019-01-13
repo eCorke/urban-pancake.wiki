@@ -1,4 +1,4 @@
-1. Business Rules
+1. Business Purpose
 2. Transaction corrections, adjustments and cancellations
 3. Administrative functions
 4. Authentication
@@ -11,7 +11,18 @@
 11. Legal or Regulatory Requirements
 
 # 1. Business Rules
-_basic functional definition_
+
+// todo base project description
+
+1. Workshop Preparation (actor: admin)
+- 
+2. Lector Registration (actor: lector)
+3. 
+ 
+Key functions:
+* workshops list (based on role, taking places, attending lectors, etc.)
+* lector profile (topology, category, tags)
+* 
 
 # 2. Transaction corrections, adjustments and cancellations
 _side effects, secondary scenarios_
