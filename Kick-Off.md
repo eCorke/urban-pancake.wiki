@@ -1,9 +1,11 @@
 1. IDENTITY
-a. GMail identity
-b. Role u nás
-c. Krátkodobé hashe
+* GMail identity
+* Role u nás
+* Krátkodobé hashe
 
 Tasky:
+* PoC na login pomocí GoogleAccout bez GMail, acc only
+* Ověřit systémový uživatel, registrace appky a odesílání emailů
 
 
 2. BE -> PROCESY
