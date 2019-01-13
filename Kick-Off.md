@@ -8,9 +8,13 @@ Tasky:
 * Ověřit systémový uživatel, registrace appky a odesílání emailů
 
 
-2. BE -> PROCESY
+2. BE
 
-3. BE -> PODÁVÁNÍ DAT
+Tasky:
+* zkontrolovat co je možné na GSuit (apps, data, API) => 
+GO 
+? vybavit GSuite licence 
+: vybavit Azure licence
 
 4. UI 
 
