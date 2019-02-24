@@ -48,20 +48,20 @@
 _Blocked User can't login to the system or be selected as Lecturer for workshop._
 
 ## UC01 - Login using Password
-Actors: any
+actors: any
 
 1. user opens `~/password` page
 2. application recognise unauthenticated user and offers authentication using password
 3. user fills out username and password, and tries to sign in
 4. if succeed, user is redirected to home page
 
-Alternate:
+alternates:
 * _2b. user is already authenticated and is redirected to homepage_
 * _4b. user authentication has failed, application shows error message and goes back to step 3._
 
 ## UC02 - Login using Google account
 
-Actors: any
+actors: any
 
 1. user opens any application page (excluding `~/password` and `~/logout`)
 2. application recognise unauthenticated user, shows message and redirects to google authentication
@@ -69,7 +69,7 @@ Actors: any
 4. application checks token, and tries to link it with user
 5. user is found and successfully logged in
 
-Alternate:
+alternates:
 * _2a. user is already authenticated_
 * _3a. user is not authenticated and stays at google login page_
 * _4a. token was planted, user is redirected back to google login page_
@@ -77,8 +77,7 @@ Alternate:
 
 ## UC03 - Setup G Suite connection
 
-Actor: administrator
-Prerequisites: UC01 or UC02
+actor: administrator, prerequisites: UC01 or UC02
 
 1. user navigates to settings page
 2. fills out all the necessary settings (customer, domain, ...)
@@ -86,8 +85,7 @@ Prerequisites: UC01 or UC02
 
 ## UC04 - User synchronisation
 
-Actor: administrator
-Prerequisites: UC03
+actor: administrator, prerequisites: UC03
 
 1. user navigates to settings page
 2. opens user synchronisation
