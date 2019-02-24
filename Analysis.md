@@ -92,3 +92,7 @@ actor: administrator, prerequisites: UC03
 3. application loads all accessible users and shows changes (disables removed users, checks roles and other information)
 4. user makes additional changes if needed
 5. all users are saved in one batch
+
+alternates:
+* _3a. no users are found, synchronisation ends_
+* _5a. technical error prevents saving, an error is shown_
