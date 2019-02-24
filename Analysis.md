@@ -74,3 +74,23 @@ Alternate:
 * _3a. user is not authenticated and stays at google login page_
 * _4a. token was planted, user is redirected back to google login page_
 * _4b. user was successfully authenticated but is blocked or not found in system, application shows message_
+
+## UC03 - Setup G Suite connection
+
+Actor: administrator
+Prerequisites: UC01 or UC02
+
+1. user navigates to settings page
+2. fills out all the necessary settings (customer, domain, ...)
+3. administrator saves settings
+
+## UC04 - User synchronisation
+
+Actor: administrator
+Prerequisites: UC03
+
+1. user navigates to settings page
+2. opens user synchronisation
+3. application loads all accessible users and shows changes (disables removed users, checks roles and other information)
+4. user makes additional changes if needed
+5. all users are saved in one batch
