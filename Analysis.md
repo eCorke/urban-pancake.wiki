@@ -66,9 +66,11 @@ Actors: any
 1. user opens any application page (excluding `~/password` and `~/logout`)
 2. application recognise unauthenticated user, shows message and redirects to google authentication
 3. after user successfully authenticate, google redirects user back to previous application page with token
-4. application checks token and successfully logs in user
+4. application checks token, and tries to link it with user
+5. user is found and successfully logged in
 
 Alternate:
 * _2a. user is already authenticated_
 * _3a. user is not authenticated and stays at google login page_
 * _4a. token was planted, user is redirected back to google login page_
+* _4b. user was successfully authenticated but is blocked or not found in system, application shows message_
